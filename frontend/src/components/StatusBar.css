@@ -1,0 +1,19 @@
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  background: #e8d5c0;
+  border-top: 1px solid #d4a574;
+  font-size: 12px;
+  color: #6b5a4a;
+  z-index: 100;
+}
+
+.status-left,
+.status-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
